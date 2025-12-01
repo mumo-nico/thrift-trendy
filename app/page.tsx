@@ -1,65 +1,68 @@
-import Image from "next/image";
+import Topbar from "@/components/layout/Topbar";
+import Navbar from "@/components/layout/Navbar";
+import Footer from "@/components/layout/Footer";
+import HeroGrid from "@/components/sections/HeroGrid";
+import FlashSale from "@/components/sections/FlashSale";
+import BagBanner from "@/components/sections/BagBanner";
+import ShopByCategory from "@/components/sections/ShopByCategory";
+import FeaturedProducts from "@/components/sections/FeaturedProducts";
+import PromoBanner from "@/components/sections/PromoBanner";
+import TopBrands from "@/components/sections/TopBrands";
+import SummerBanner from "@/components/sections/SummerBanner";
+import SellingProducts from "@/components/sections/SellingProducts";
+import GenderExclusive from "@/components/sections/GenderExclusive";
+import NewArrivals from "@/components/sections/NewArrivals";
+import InstagramFeed from "@/components/sections/InstagramFeed";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
+    <div className="min-h-screen bg-background">
+      {/* 1. Topbar */}
+      <Topbar />
+
+      {/* 2. Navbar - Sticky */}
+      <Navbar />
+
+      <main>
+        {/* 3. Hero Section with 6 cards */}
+        <HeroGrid />
+
+        {/* 4. Flash Sale (8 cards 4x4) */}
+        <FlashSale />
+
+        {/* 5. Bag Banner (3 cards) */}
+        <BagBanner />
+
+        {/* 6. Shop By Category (4 cards) */}
+        <ShopByCategory />
+
+        {/* 7. Featured Products (8 cards 4x4) */}
+        <FeaturedProducts />
+
+        {/* 8. 30% Off Promo Banner (1 big card) */}
+        <PromoBanner />
+
+        {/* 9. Top Brands (8 cards 4x4) */}
+        <TopBrands />
+
+        {/* 10. Summer Sale Banner (22% off) */}
+        <SummerBanner />
+
+        {/* 11. Selling Products (9 cards 3x3) */}
+        <SellingProducts />
+
+        {/* 12. Women & Men Exclusive (2 cards) */}
+        <GenderExclusive />
+
+        {/* 13. New Arrivals (8 cards 4x4) */}
+        <NewArrivals />
+
+        {/* 14. Instagram Feed */}
+        <InstagramFeed />
       </main>
+
+      {/* 15 & 16. Footer with Copyright */}
+      <Footer />
     </div>
   );
 }
