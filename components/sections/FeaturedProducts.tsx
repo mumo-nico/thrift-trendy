@@ -5,14 +5,14 @@ import ProductCard from "../ui/ProductCard";
 import SectionTitle from "../ui/SectionTitle";
 
 const featuredProducts = [
-  { id: 9, image: "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=400&h=500&fit=crop", name: "Elegant Summer Dress", price: 89.99, isNew: true, rating: 5 },
-  { id: 10, image: "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=400&h=500&fit=crop", name: "Floral Print Maxi Dress", price: 129.00, rating: 4 },
-  { id: 11, image: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&h=500&fit=crop", name: "Designer Evening Gown", price: 199.99, rating: 5 },
-  { id: 12, image: "https://images.unsplash.com/photo-1562572159-4efc207f5aff?w=400&h=500&fit=crop", name: "Casual Linen Blazer", price: 149.00, isNew: true, rating: 4 },
-  { id: 13, image: "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=400&h=500&fit=crop", name: "Vintage Denim Collection", price: 79.99, rating: 5 },
-  { id: 14, image: "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=400&h=500&fit=crop", name: "Boho Chic Ensemble", price: 119.00, rating: 4 },
-  { id: 15, image: "https://images.unsplash.com/photo-1509631179647-0177331693ae?w=400&h=500&fit=crop", name: "Premium Silk Blouse", price: 159.99, isNew: true, rating: 5 },
-  { id: 16, image: "https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=400&h=500&fit=crop", name: "Modern Minimalist Set", price: 189.00, rating: 4 },
+  { id: 9, image: "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=400&h=500&fit=crop", name: "Elegant Summer Dress", price: 2800, isNew: true, rating: 5 },
+  { id: 10, image: "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=400&h=500&fit=crop", name: "Floral Print Maxi Dress", price: 3500, rating: 4 },
+  { id: 11, image: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&h=500&fit=crop", name: "Designer Evening Gown", price: 4800, rating: 5 },
+  { id: 12, image: "https://images.unsplash.com/photo-1562572159-4efc207f5aff?w=400&h=500&fit=crop", name: "Casual Linen Blazer", price: 3800, isNew: true, rating: 4 },
+  { id: 13, image: "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=400&h=500&fit=crop", name: "Vintage Denim Collection", price: 2200, rating: 5 },
+  { id: 14, image: "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=400&h=500&fit=crop", name: "Boho Chic Ensemble", price: 3200, rating: 4 },
+  { id: 15, image: "https://images.unsplash.com/photo-1509631179647-0177331693ae?w=400&h=500&fit=crop", name: "Premium Silk Blouse", price: 4200, isNew: true, rating: 5 },
+  { id: 16, image: "https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=400&h=500&fit=crop", name: "Modern Minimalist Set", price: 4500, rating: 4 },
 ];
 
 const FeaturedProducts = () => {

@@ -13,7 +13,7 @@ const Footer = () => {
               <Truck className="w-10 h-10 text-gold" />
               <div>
                 <h4 className="font-semibold text-sm uppercase" style={{ fontFamily: "var(--font-display)" }}>Free Shipping</h4>
-                <p className="text-xs text-white/60" style={{ fontFamily: "var(--font-body)" }}>On orders over $100</p>
+                <p className="text-xs text-white/60" style={{ fontFamily: "var(--font-body)" }}>On orders over Ksh 5,000</p>
               </div>
             </div>
             <div className="flex items-center gap-4">

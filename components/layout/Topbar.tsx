@@ -18,7 +18,7 @@ const Topbar = () => {
         </div>
         <div className="flex items-center gap-2">
           <MapPin className="w-3 h-3" />
-          <span>Free Shipping on Orders Over $100</span>
+          <span>Free Shipping on Orders Over Ksh 5,000</span>
         </div>
         <div className="flex items-center gap-4">
           <select className="bg-transparent border-none text-xs cursor-pointer focus:outline-none">

@@ -10,9 +10,9 @@ import { Heart, ShoppingBag, Star, Minus, Plus, Truck, RotateCcw, Shield } from 
 const product = {
   id: 1,
   name: "Premium Leather Sneakers",
-  price: 149.99,
-  originalPrice: 199.99,
-  discount: 25,
+  price: 3800,
+  originalPrice: 4800,
+  discount: 21,
   rating: 4.8,
   reviews: 128,
   description: "Crafted with premium leather and designed for ultimate comfort. These sneakers feature a cushioned insole, durable rubber outsole, and timeless design that pairs perfectly with any outfit.",
@@ -22,7 +22,7 @@ const product = {
     "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=800&h=800&fit=crop",
     "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&h=800&fit=crop",
   ],
-  sizes: ["US 6", "US 7", "US 8", "US 9", "US 10", "US 11"],
+  sizes: ["EU 38", "EU 39", "EU 40", "EU 41", "EU 42", "EU 43"],
   colors: ["Black", "White", "Red", "Navy"],
   category: "Footwear",
 };
@@ -79,10 +79,10 @@ export default function ProductPage() {
               </div>
 
               <div className="flex items-center gap-4">
-                <span className="text-3xl font-bold text-navy" style={{ fontFamily: "var(--font-body)" }}>${product.price}</span>
+                <span className="text-3xl font-bold text-navy" style={{ fontFamily: "var(--font-body)" }}>Ksh {product.price.toLocaleString()}</span>
                 {product.originalPrice && (
                   <>
-                    <span className="text-xl text-gray-400 line-through">${product.originalPrice}</span>
+                    <span className="text-xl text-gray-400 line-through">Ksh {product.originalPrice.toLocaleString()}</span>
                     <span className="px-3 py-1 bg-rose text-white text-sm font-bold rounded-full">-{product.discount}%</span>
                   </>
                 )}

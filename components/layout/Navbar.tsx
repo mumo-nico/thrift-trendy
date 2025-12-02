@@ -59,11 +59,16 @@ const Navbar = () => {
             </button>
 
             {/* Logo */}
-            <Link href="/" className="flex-shrink-0">
-              <h1 className="text-2xl md:text-3xl font-bold tracking-tight" style={{ fontFamily: "var(--font-display)" }}>
-                THRIFT<span className="text-rose">TRENDY</span>
-              </h1>
-            </Link>
+            <div className="flex items-center gap-6">
+              <Link href="/" className="flex-shrink-0">
+                <h1 className="text-2xl md:text-3xl font-bold tracking-tight" style={{ fontFamily: "var(--font-display)" }}>
+                  THRIFT<span className="text-rose">TRENDY</span>
+                </h1>
+              </Link>
+              <Link href="/dashboard" className="hidden md:flex items-center gap-2 px-4 py-2 bg-navy text-white text-xs font-semibold uppercase tracking-wider rounded-lg hover:bg-navy/90 transition-colors" style={{ fontFamily: "var(--font-body)" }}>
+                Dashboard
+              </Link>
+            </div>
 
             {/* Desktop Navigation */}
             <div className="hidden md:flex items-center gap-6">

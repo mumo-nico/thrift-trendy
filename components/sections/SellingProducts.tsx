@@ -4,15 +4,15 @@ import Link from "next/link";
 import SectionTitle from "../ui/SectionTitle";
 
 const sellingProducts = [
-  { image: "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=200&h=200&fit=crop", name: "Silver High Neck Sweater", price: 210.00, category: "Men's Fashion" },
-  { image: "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=200&h=200&fit=crop", name: "Yellow Casual Sweater", price: 110.00, category: "Women's Fashion" },
-  { image: "https://images.unsplash.com/photo-1542272604-787c3835535d?w=200&h=200&fit=crop", name: "Denim Blue Jeans", price: 140.00, category: "Men's Fashion" },
-  { image: "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=200&h=200&fit=crop", name: "Black White Sweater", price: 180.00, category: "Men's Fashion" },
-  { image: "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=200&h=200&fit=crop", name: "Gray Overcoat Women", price: 110.00, category: "Women's Fashion" },
-  { image: "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=200&h=200&fit=crop", name: "Women's Fashion", price: 140.00, category: "Fashion" },
-  { image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=200&h=200&fit=crop", name: "Nike Red", price: 210.00, category: "Men's Fashion" },
-  { image: "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=200&h=200&fit=crop", name: "North Star Blue", price: 110.00, category: "Women's Fashion" },
-  { image: "https://images.unsplash.com/photo-1560343090-f0409e92791a?w=200&h=200&fit=crop", name: "North Star Blue", price: 110.00, category: "Women's Fashion" },
+  { image: "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=200&h=200&fit=crop", name: "Silver High Neck Sweater", price: 3200, category: "Men's Fashion" },
+  { image: "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=200&h=200&fit=crop", name: "Yellow Casual Sweater", price: 2200, category: "Women's Fashion" },
+  { image: "https://images.unsplash.com/photo-1542272604-787c3835535d?w=200&h=200&fit=crop", name: "Denim Blue Jeans", price: 2800, category: "Men's Fashion" },
+  { image: "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=200&h=200&fit=crop", name: "Black White Sweater", price: 3500, category: "Men's Fashion" },
+  { image: "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=200&h=200&fit=crop", name: "Gray Overcoat Women", price: 2200, category: "Women's Fashion" },
+  { image: "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=200&h=200&fit=crop", name: "Women's Fashion Tee", price: 1500, category: "Fashion" },
+  { image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=200&h=200&fit=crop", name: "Nike Red", price: 4200, category: "Men's Fashion" },
+  { image: "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=200&h=200&fit=crop", name: "North Star Blue", price: 1800, category: "Women's Fashion" },
+  { image: "https://images.unsplash.com/photo-1560343090-f0409e92791a?w=200&h=200&fit=crop", name: "Running Sneakers", price: 3800, category: "Footwear" },
 ];
 
 const SellingProducts = () => {
@@ -63,7 +63,7 @@ const SellingProducts = () => {
                 <h3 className="font-medium text-sm text-gray-800 truncate group-hover:text-rose transition-colors" style={{ fontFamily: "var(--font-body)" }}>
                   {product.name}
                 </h3>
-                <p className="font-bold text-navy mt-1" style={{ fontFamily: "var(--font-body)" }}>${product.price.toFixed(2)}</p>
+                <p className="font-bold text-navy mt-1" style={{ fontFamily: "var(--font-body)" }}>Ksh {product.price.toLocaleString()}</p>
               </div>
             </Link>
           ))}

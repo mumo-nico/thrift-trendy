@@ -6,14 +6,14 @@ import ProductCard from "../ui/ProductCard";
 import SectionTitle from "../ui/SectionTitle";
 
 const flashProducts = [
-  { id: 1, image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=500&fit=crop", name: "Nike Air Max 270 React", price: 89.99, originalPrice: 159.99, discount: 44 },
-  { id: 2, image: "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400&h=500&fit=crop", name: "Classic Leather Sneakers", price: 65.00, originalPrice: 120.00, discount: 46 },
-  { id: 3, image: "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=400&h=500&fit=crop", name: "Slim Fit Denim Jacket", price: 75.00, originalPrice: 140.00, discount: 46 },
-  { id: 4, image: "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&h=500&fit=crop", name: "Premium Cotton Hoodie", price: 49.99, originalPrice: 89.99, discount: 44 },
-  { id: 5, image: "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=400&h=500&fit=crop", name: "Adidas Ultra Boost", price: 129.99, originalPrice: 199.99, discount: 35 },
-  { id: 6, image: "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=400&h=500&fit=crop", name: "Jordan Retro High", price: 149.99, originalPrice: 220.00, discount: 32 },
-  { id: 7, image: "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=500&fit=crop", name: "Vintage Bomber Jacket", price: 89.99, originalPrice: 165.00, discount: 45 },
-  { id: 8, image: "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=500&fit=crop", name: "Designer Crossbody Bag", price: 59.99, originalPrice: 110.00, discount: 45 },
+  { id: 1, image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=500&fit=crop", name: "Nike Air Max 270 React", price: 2800, originalPrice: 4500, discount: 38 },
+  { id: 2, image: "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400&h=500&fit=crop", name: "Classic Leather Sneakers", price: 2200, originalPrice: 3800, discount: 42 },
+  { id: 3, image: "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=400&h=500&fit=crop", name: "Slim Fit Denim Jacket", price: 2500, originalPrice: 4200, discount: 40 },
+  { id: 4, image: "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&h=500&fit=crop", name: "Premium Cotton Hoodie", price: 1500, originalPrice: 2800, discount: 46 },
+  { id: 5, image: "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=400&h=500&fit=crop", name: "Adidas Ultra Boost", price: 3800, originalPrice: 5200, discount: 27 },
+  { id: 6, image: "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=400&h=500&fit=crop", name: "Jordan Retro High", price: 4200, originalPrice: 5800, discount: 28 },
+  { id: 7, image: "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=500&fit=crop", name: "Vintage Bomber Jacket", price: 2800, originalPrice: 4500, discount: 38 },
+  { id: 8, image: "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=500&fit=crop", name: "Designer Crossbody Bag", price: 1800, originalPrice: 3200, discount: 44 },
 ];
 
 const FlashSale = () => {

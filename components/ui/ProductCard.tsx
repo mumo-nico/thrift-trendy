@@ -45,8 +45,8 @@ const ProductCard = ({ image, name, price, originalPrice, discount, isNew, ratin
         )}
         <h3 className="font-medium text-sm text-gray-800 mb-2 line-clamp-2 group-hover:text-rose transition-colors uppercase" style={{ fontFamily: "var(--font-display)" }}>{name}</h3>
         <div className="flex items-center gap-2">
-          <span className="font-bold text-lg text-navy" style={{ fontFamily: "var(--font-body)" }}>${price.toFixed(2)}</span>
-          {originalPrice && <span className="text-sm text-gray-400 line-through" style={{ fontFamily: "var(--font-body)" }}>${originalPrice.toFixed(2)}</span>}
+          <span className="font-bold text-lg text-navy" style={{ fontFamily: "var(--font-body)" }}>Ksh {price.toLocaleString()}</span>
+          {originalPrice && <span className="text-sm text-gray-400 line-through" style={{ fontFamily: "var(--font-body)" }}>Ksh {originalPrice.toLocaleString()}</span>}
         </div>
       </div>
     </div>
